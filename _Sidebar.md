@@ -11,6 +11,8 @@
 - [Creating Characters](Creating-Characters)
 - [Creating Levels](Creating-Levels)
 - [Procedural Rooms](Procedural-Rooms)
+- [Procedural Props](Procedural-Props)
+- [Standalone Script Mods](Standalone-Script-Mods)
 - [Sex Animations](Sex-Animations)
 
 ### Build and publish
